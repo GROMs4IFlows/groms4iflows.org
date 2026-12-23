@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="The first two chapters of a forthcoming book on Galerkin Reduced Order Models for Incompressible Flows.">
+  <title>Galerkin Reduced Order Models for Incompressible Flows</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Montserrat:wght@600;700&amp;display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --maroon: #82030f;
+      --orange: #b85700;
+      --ink: #221f20;
+      --muted: #625b58;
+      --line: #e5dedc;
+      --soft: #f6f2f0;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: #fff;
+      color: var(--ink);
+      font: 16px/1.7 Inter, Arial, sans-serif;
+      border-top: 6px solid var(--maroon);
+    }
+    .container {
+      width: min(100% - 48px, 1100px);
+      margin-inline: auto;
+    }
+    main { padding: clamp(64px, 11vw, 124px) 0 clamp(64px, 9vw, 100px); }
+    .eyebrow {
+      margin: 0 0 14px;
+      color: var(--orange);
+      font-size: .78rem;
+      font-weight: 600;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+    }
+    h1 {
+      margin: 0;
+      font: 700 clamp(2.35rem, 6vw, 4rem)/1.13 Montserrat, Arial, sans-serif;
+      letter-spacing: -.035em;
+    }
+    .subtitle {
+      margin: 16px 0 26px;
+      color: var(--muted);
+      font-size: clamp(1.05rem, 2.2vw, 1.3rem);
+    }
+    .intro {
+      max-width: 720px;
+      padding-top: 23px;
+      border-top: 1px solid var(--line);
+      margin: 0 0 30px;
+      font-size: 1.05rem;
+    }
+    .button {
+      display: inline-flex;
+      align-items: center;
+      gap: .6em;
+      max-width: 100%;
+      padding: 12px 23px;
+      border-radius: 999px;
+      background: var(--maroon);
+      color: white;
+      font-size: .95rem;
+      font-weight: 600;
+      text-decoration: none;
+    }
+    .button:hover { background: #65020b; }
+    .button:focus-visible { outline: 3px solid var(--orange); outline-offset: 4px; }
+    footer {
+      padding: 22px 0;
+      background: var(--soft);
+      border-top: 1px solid var(--line);
+      color: var(--muted);
+      font-size: .85rem;
+    }
+    @media (max-width: 480px) {
+      .container { width: calc(100% - 36px); }
+      .button { padding-inline: 16px; }
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <p class="eyebrow">Book in preparation</p>
+    <h1>Galerkin Reduced Order Models for Incompressible Flows</h1>
+    <p class="subtitle">Omer San, Changhong Mou, Francesco Ballarin, and Traian Iliescu</p>
+    <p class="intro">The first two chapters of a forthcoming book on Galerkin Reduced Order Models for Incompressible Flows are available here. They introduce the subject and lay the foundations for the material developed in the subsequent chapters. This preliminary manuscript offers readers an early introduction to the book.</p>
+    <a class="button" href="https://www.groms4iflows.org/san2026galerkin.pdf">Read the first two chapters (PDF) <span aria-hidden="true">&#8599;</span></a>
+  </main>
+  <footer>
+    <div class="container">Galerkin Reduced Order Models for Incompressible Flows &middot; 2026 &middot; Preliminary manuscript</div>
+  </footer>
+</body>
+</html>
